@@ -1,0 +1,10 @@
+{
+  "name": "pi-compact-flash",
+  "version": "1.0.0",
+  "description": "Delegate Pi compaction to a cheaper, faster model — deepseek-v4-flash by default, configurable to any model.",
+  "keywords": ["pi-package", "compaction", "summarization", "context"],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  }
+}
